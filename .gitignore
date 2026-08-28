@@ -1,0 +1,47 @@
+# ── Artefactos de build ───────────────────────────────────────────────
+# El APK se regenera con `flutter build apk --release` (ver _config/tech.md).
+# No va al repo: pesa 48 MB y cada rebuild dejaría otra copia en el historial.
+*.apk
+*.aab
+stages/04-apk/output/*.apk
+
+# Flutter / Dart
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/coverage/
+app/.widget_preview/
+
+# Android / Gradle
+app/android/.gradle/
+app/android/local.properties
+app/android/captures/
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+.cxx/
+
+# Firma — nunca commitear un keystore
+*.jks
+*.keystore
+key.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Sistema
+.DS_Store
+*.log
+*.swp
+Thumbs.db
+
+# Metodología (material de referencia, no se republica)
+ICM.pdf
